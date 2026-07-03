@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A parent-focused Chrome extension that detects and hides potentially harmful YouTube comments using RoBERTa-BiLSTM analysis.">
+  <meta name="theme-color" content="#102f3a">
+  <meta property="og:title" content="Cyberbullying Detection Tool">
+  <meta property="og:description" content="AI-assisted protection for harmful YouTube comments, designed for parents.">
+  <meta property="og:image" content="assets/screenshots/dashboard-parent-mode.png">
+  <title>Cyberbullying Detection Tool</title>
+  <link rel="icon" type="image/png" href="assets/icon128.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Cyberbullying Detection Tool home">
+      <img src="assets/icon128.png" alt="" width="36" height="36">
+      <span>Cyberbullying Detection Tool</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-nav>
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#results">Results</a>
+      <a href="#install">Install</a>
+      <a class="nav-download" href="downloads/Cyberbullying-Detection-Extension.zip" download>Download ZIP</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Parent-focused protection for YouTube</p>
+        <h1 id="hero-title"><span>Cyberbullying</span><span class="hero-title-accent">Detection Tool</span></h1>
+        <p class="hero-lead">A Chrome extension that analyzes visible English YouTube comments, hides potentially harmful content, and gives parents a private place to review what was detected.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="downloads/Cyberbullying-Detection-Extension.zip" download>Download extension</a>
+          <a class="button button-secondary" href="#product-tour">Explore the interface</a>
+        </div>
+        <ul class="hero-facts" aria-label="Product highlights">
+          <li><strong>Real-time</strong><span>comment screening</span></li>
+          <li><strong>Parent mode</strong><span>protected review</span></li>
+          <li><strong>Evidence</strong><span>PDF-ready reports</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-product" aria-label="Extension interface preview">
+        <div class="browser-label"><span></span><span></span><span></span><b>Chrome extension</b></div>
+        <img class="hero-dashboard" src="assets/screenshots/dashboard-parent-mode.png" alt="Cyberbullying Detection Tool parent dashboard showing detected comments">
+        <img class="hero-warning" src="assets/screenshots/youtube-warning.png" alt="Warning displayed when a potentially abusive YouTube comment is hidden">
+      </div>
+      <a class="hero-next" href="#why">See what it protects</a>
+    </section>
+
+    <section class="problem-band" id="why" aria-labelledby="why-title">
+      <div class="section-shell problem-layout">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Designed for a difficult moment</p>
+          <h2 id="why-title">Reduce direct exposure without removing parental context.</h2>
+        </div>
+        <div class="problem-copy reveal">
+          <p>Children can encounter harmful language while reading ordinary YouTube comments. The extension places a warning over comments classified as cyberbullying while keeping the original content available to an authenticated parent.</p>
+          <p class="note">It supports parental review rather than replacing parental judgement. AI predictions can be imperfect, and the current version analyzes English comments only.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Protection happens in four clear steps.</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-number">01</span>
+            <h3>Observe</h3>
+            <p>The extension reads visible comments on the YouTube page while detection is enabled.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-number">02</span>
+            <h3>Analyze</h3>
+            <p>Comment text is sent to the FastAPI service for RoBERTa-BiLSTM classification.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-number">03</span>
+            <h3>Shield</h3>
+            <p>Potentially harmful comments are replaced with a clear warning before direct viewing.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-number">04</span>
+            <h3>Review</h3>
+            <p>Parents can sign in, inspect detected content, and create documentation reports.</p>
+          </li>
+        </ol>
+
+        <div class="warning-demo reveal">
+          <div class="warning-demo-copy">
+            <span class="status-dot"></span>
+            <p class="eyebrow">On the YouTube page</p>
+            <h3>Harmful content is interrupted, not silently removed.</h3>
+            <p>The child sees a warning in place of the original comment. Parent controls preserve the context needed for responsible review.</p>
+          </div>
+          <figure>
+            <img src="assets/screenshots/youtube-warning.png" alt="YouTube comment replaced by a Potential Abusive Content Detected warning" loading="lazy">
+            <figcaption>Example of the warning shown over a detected comment.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="tour-section" id="product-tour" aria-labelledby="tour-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Product tour</p>
+          <h2 id="tour-title">One extension, two levels of visibility.</h2>
+          <p>Move through the real interface to see how child-facing protection and parent controls work together.</p>
+        </div>
+
+        <div class="product-tour reveal">
+          <div class="tour-tabs" role="tablist" aria-label="Extension interface screens">
+            <button type="button" role="tab" aria-selected="true" aria-controls="tour-panel" id="tab-child" data-tour-tab data-image="assets/screenshots/dashboard-child-mode.png" data-alt="Extension dashboard in child mode with detected comments hidden" data-kicker="Child-facing protection" data-title="Sensitive details stay out of view." data-copy="When parent mode is off, detected comment details remain hidden while the protection status and blocked-comment count stay visible.">Child mode</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="tour-panel" id="tab-parent" data-tour-tab data-image="assets/screenshots/dashboard-parent-mode.png" data-alt="Extension dashboard in parent mode showing detected comment context" data-kicker="Authenticated review" data-title="Parents can inspect the context." data-copy="After login, a parent can review the comment, video information, author details, timestamp, and available detection context.">Parent mode</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="tour-panel" id="tab-report" data-tour-tab data-image="assets/screenshots/incident-report.png" data-alt="Incident documentation report preview with report ID and SHA-256 hash" data-kicker="Incident documentation" data-title="Detected comments become a reviewable record." data-copy="The report preview summarizes detected comments and includes a report ID, generation time, and SHA-256 integrity hash before PDF export.">Reports</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="tour-panel" id="tab-recovery" data-tour-tab data-image="assets/screenshots/otp-reset.png" data-alt="One-time password recovery interface" data-kicker="Account recovery" data-title="OTP recovery supports parent access." data-copy="A registered parent can request an email OTP, verify it, and securely reset a forgotten password.">Recovery</button>
+          </div>
+
+          <div class="tour-stage" id="tour-panel" role="tabpanel" aria-labelledby="tab-child">
+            <div class="tour-device">
+              <img src="assets/screenshots/dashboard-child-mode.png" alt="Extension dashboard in child mode with detected comments hidden" data-tour-image loading="lazy">
+            </div>
+            <div class="tour-copy">
+              <p class="eyebrow" data-tour-kicker>Child-facing protection</p>
+              <h3 data-tour-title>Sensitive details stay out of view.</h3>
+              <p data-tour-copy>When parent mode is off, detected comment details remain hidden while the protection status and blocked-comment count stay visible.</p>
+              <span class="tour-counter" data-tour-counter>01 / 04</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section" id="features" aria-labelledby="features-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Parent controls</p>
+          <h2 id="features-title">Built around review, recovery, and accountability.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <span class="feature-mark">A</span>
+            <h3>Protected parent access</h3>
+            <p>Password-protected parent mode separates child-facing protection from sensitive comment review.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-mark">B</span>
+            <h3>Context-aware review</h3>
+            <p>Parents can inspect the detected text together with available video, author, and time information.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-mark">C</span>
+            <h3>Evidence reports</h3>
+            <p>Incident summaries include traceable report details and can be saved as PDF for responsible follow-up.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-mark">D</span>
+            <h3>Secure recovery</h3>
+            <p>Email OTP verification supports password recovery without exposing the existing parent password.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="architecture-section" id="architecture" aria-labelledby="architecture-title">
+      <div class="section-shell architecture-layout">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Behind the extension</p>
+          <h2 id="architecture-title">A small browser interface backed by a complete detection service.</h2>
+          <p>The interface runs in Chrome. Prediction, authentication, and report services run through the deployed FastAPI backend and database on Render.</p>
+        </div>
+        <div class="pipeline reveal" aria-label="System processing flow">
+          <div><b>1</b><span>Chrome extension</span><small>Collects visible comment text</small></div>
+          <i aria-hidden="true">&#8594;</i>
+          <div><b>2</b><span>FastAPI on Render</span><small>Validates requests and serves predictions</small></div>
+          <i aria-hidden="true">&#8594;</i>
+          <div><b>3</b><span>RoBERTa-BiLSTM</span><small>Classifies comment language</small></div>
+          <i aria-hidden="true">&#8594;</i>
+          <div><b>4</b><span>Parent review</span><small>Stores context and report events</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section" id="results" aria-labelledby="results-title">
+      <div class="section-shell results-layout">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Project evaluation</p>
+          <h2 id="results-title">Promising results, presented with the right limits.</h2>
+          <p>Testing indicates that the prototype can support the intended workflow. These figures describe the evaluated project version, not a guarantee for every real-world comment.</p>
+        </div>
+        <div class="result-list reveal">
+          <div class="result-row">
+            <div><strong>89.91%</strong><span>Test accuracy</span></div>
+            <div class="meter"><span style="--value:89.91%"></span></div>
+          </div>
+          <div class="result-row">
+            <div><strong>93.61%</strong><span>Cyberbullying F1-score</span></div>
+            <div class="meter"><span style="--value:93.61%"></span></div>
+          </div>
+          <div class="result-row">
+            <div><strong>4.42 / 5</strong><span>Overall UAT mean</span></div>
+            <div class="meter"><span style="--value:88.4%"></span></div>
+          </div>
+          <p class="result-footnote">UAT involved 21 respondents. The results provide early evidence of acceptance and should not be treated as a final general conclusion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="install-section" id="install" aria-labelledby="install-title">
+      <div class="section-shell">
+        <div class="install-header reveal">
+          <div>
+            <p class="eyebrow">Try the prototype</p>
+            <h2 id="install-title">Install it in Chrome in a few minutes.</h2>
+          </div>
+          <a class="button button-primary" href="downloads/Cyberbullying-Detection-Extension.zip" download>Download ZIP</a>
+        </div>
+        <ol class="install-steps">
+          <li class="reveal"><b>1</b><span><strong>Extract the ZIP</strong>Unzip the downloaded package to a permanent folder on your computer.</span></li>
+          <li class="reveal"><b>2</b><span><strong>Open extensions</strong>Enter <code>chrome://extensions</code> in Chrome and enable Developer mode.</span></li>
+          <li class="reveal"><b>3</b><span><strong>Load the folder</strong>Select Load unpacked, then choose the folder containing <code>manifest.json</code>.</span></li>
+          <li class="reveal"><b>4</b><span><strong>Open YouTube</strong>Pin the extension, visit a video with comments, and keep detection enabled.</span></li>
+        </ol>
+        <div class="install-note reveal">
+          <strong>Prototype availability</strong>
+          <p>The backend must be online for predictions and account features to work. This package is intended for project demonstration and evaluation.</p>
+          <a href="https://cyberbullying-detection-api-v2.onrender.com/health" target="_blank" rel="noreferrer">Check API status</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="section-shell faq-layout">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Questions</p>
+          <h2 id="faq-title">What users should know.</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary>Does the extension work without an internet connection?</summary>
+            <p>No. Comment text must reach the hosted prediction API, so the extension needs an active internet connection and an available backend.</p>
+          </details>
+          <details>
+            <summary>Does it support languages other than English?</summary>
+            <p>The current prototype is designed and evaluated for English comments only.</p>
+          </details>
+          <details>
+            <summary>Can the AI make an incorrect decision?</summary>
+            <p>Yes. Language can be ambiguous, sarcastic, or context-dependent. The tool assists parents and does not replace human judgement.</p>
+          </details>
+          <details>
+            <summary>Where do the extension files run?</summary>
+            <p>The popup and comment-handling code run in Chrome. Model prediction, account services, and database operations run through the hosted backend.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand footer-brand" href="#top">
+        <img src="assets/icon128.png" alt="" width="32" height="32">
+        <span>Cyberbullying Detection Tool</span>
+      </a>
+      <p>Chrome Extension for Cyberbullying Detection using RoBERTa-BiLSTM.</p>
+    </div>
+    <p>Final Year Project prototype | Parent-focused | English comments</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
